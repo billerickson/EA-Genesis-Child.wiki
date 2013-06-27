@@ -21,6 +21,7 @@ This stops `<pre>` and `<div>` elements within the Gist markup from having space
 
 ## Bootstrap 3 Tables
 ~~~css
+/* # Tables */
 table {
   max-width: 100%;
   background-color: transparent;
@@ -66,12 +67,18 @@ th {
   background-color: #fff;
 }
 
+
+/* ## Condensed Table */
+
 .table-condensed thead > tr > th,
 .table-condensed tbody > tr > th,
 .table-condensed thead > tr > td,
 .table-condensed tbody > tr > td {
   padding: 4px 5px;
 }
+
+
+/* ## Bordered Table */
 
 .table-bordered {
   border: 1px solid #ddd;
@@ -149,10 +156,16 @@ th {
   border-top-right-radius: 4px;
 }
 
+
+/* ## Striped Table */
+
 .table-striped > tbody > tr:nth-child(odd) > td,
 .table-striped > tbody > tr:nth-child(odd) > th {
   background-color: #f9f9f9;
 }
+
+
+/* ## Hover Effect */
 
 .table-hover > tbody > tr:hover > td,
 .table-hover > tbody > tr:hover > th {
