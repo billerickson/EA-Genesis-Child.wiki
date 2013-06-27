@@ -59,7 +59,7 @@ th {
 }
 
 .table tbody + tbody {
-  border-top: 2px solid #dddddd;
+  border-top: 2px solid #ddd;
 }
 
 .table .table {
@@ -84,7 +84,7 @@ th {
 .table-bordered > tbody > tr > th,
 .table-bordered > thead > tr > td,
 .table-bordered > tbody > tr > td {
-  border-left: 1px solid #dddddd;
+  border-left: 1px solid #ddd;
 }
 
 .table-bordered > caption + thead > tr:first-child th,
