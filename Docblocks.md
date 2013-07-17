@@ -21,13 +21,13 @@ Function level docblock:
  *
  * Long description (if needed )
  *
- * @since 1.0.0
+ * @since  1.0.0
  * @author Mark Jaquith
- * @link http://.com
- * @uses [function]
- * @see [callback]
+ * @link   http://.com
+ * @uses   [function]
+ * @see    [callback]
  * @global array $post [optional description]
- * @param string $title [optional description]
+ * @param  string $title [optional description]
  * @return string [optional description]
  */
 ```
