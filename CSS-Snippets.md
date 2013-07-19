@@ -2,7 +2,9 @@ CSS snippets for implementing specific fixes, that aren't worthy of being in the
 
 ### Three column support
 ...
+
 ---
+
 ### Embedded Gists
 This stops `<pre>` and `<div>` elements within the Gist markup from having spaces `::after` the elements (needed), and also sets a more sensible line-height (optional).
 ~~~css
@@ -19,7 +21,9 @@ This stops `<pre>` and `<div>` elements within the Gist markup from having space
 	line-height: 1.2;
 }
 ~~~
+
 ---
+
 ### Two column layout with flexible content area, static sidebar
 
 This is useful in the event your client has something in the sidebar area (ads, etc) that does not scale down. It lets you have a fluid layout, but keep a fixed sidebar width. For example, see [Leites Culinaria](http://leitesculinaria.com/).
