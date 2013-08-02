@@ -147,7 +147,7 @@ Table with <code>.table .table-striped</code> class.
 <div class="alert alert-success">This is an alert success with <code>.alert .alert-success</code></div>
 <div class="alert alert-info">This is an alert info with <code>.alert .alert-info</code></div>
 <h2>Buttons</h2>
-<p>Button styles can be applied to anything with the <code>.button</code> class applied. However, typically you'll want to apply these to only <code>&lt;a&gt;</code> and <code>&lt;button&gt;</code> elements for the best rendering.</p>
+<p>Button styles can be applied to anything with the <code>.button</code> class applied. However, typically you will want to apply these to only <code>&lt;a&gt;</code> and <code>&lt;button&gt;</code> elements for the best rendering.</p>
 <table class="table table-bordered table-striped">
   <thead>
 	<tr>
